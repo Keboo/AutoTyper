@@ -30,7 +30,7 @@
     <PackageVersion Include="Microsoft.Extensions.Hosting" Version="11.0.1" />
     <PackageVersion Include="Microsoft.NET.Test.Sdk" Version="18.13.0" />
     <PackageVersion Include="Moq" Version="4.21.0" />
-    <PackageVersion Include="Moq.AutoMock" Version="4.0.3" />
+    <PackageVersion Include="Moq.AutoMock" Version="4.1.0" />
     <PackageVersion Include="System.CommandLine" Version="3.0.1" />
     <PackageVersion Include="TextCopy" Version="6.2.1" />
     <PackageVersion Include="Velopack" Version="1.2.161" />
